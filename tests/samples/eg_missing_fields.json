@@ -1,0 +1,14 @@
+{
+  "country": "EG",
+  "invoice_type": "standard",
+  "invoice_number": "",
+  "issue_date": "2026-12-20",
+  "currency": "EGP",
+  "seller": {"name": "شركة النور للتجارة", "tax_registration_number": "12345678"},
+  "buyer": {"name": "مؤسسة الأمل"},
+  "lines": [
+    {"description": "ورق طباعة A4", "quantity": 10, "unit_price": 120, "tax_rate": 14},
+    {"description": "حبر طابعة", "quantity": 2, "unit_price": 450, "tax_rate": 14}
+  ],
+  "totals": {"subtotal": 2100, "tax": 294, "total": 2394}
+}
