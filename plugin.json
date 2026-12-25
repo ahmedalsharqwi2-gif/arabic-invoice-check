@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "arabic-invoice-check",
+  "displayName": "Arabic Invoice Check",
+  "version": "1.0.0",
+  "description": "Check an Egyptian (ETA) or Saudi (ZATCA) invoice locally: missing mandatory fields, tax arithmetic, tax registration number shape, and risk warnings. A local structural and arithmetic analysis, not a tax-registry lookup and not an ETA or ZATCA integration. No upload, no API key, no filing.",
+  "author": {
+    "name": "Ahmed Alsharqwi",
+    "email": "info@mongezai.online",
+    "url": "https://www.mongezai.online"
+  },
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/arabic-invoice-check",
+  "license": "MIT",
+  "keywords": [
+    "arabic invoice",
+    "e-invoicing",
+    "vat",
+    "tax",
+    "egypt",
+    "saudi arabia",
+    "zatca",
+    "eta",
+    "فاتورة",
+    "ضريبة",
+    "فاتورة إلكترونية"
+  ]
+}
