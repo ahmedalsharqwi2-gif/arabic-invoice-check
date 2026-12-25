@@ -1,0 +1,22 @@
+{
+  "country": "EG",
+  "invoice_type": "standard",
+  "invoice_number": "EG-2026-1187",
+  "issue_date": "2026-12-22",
+  "currency": "EGP",
+  "seller": {
+    "name": "شركة الدلتا للأجهزة الكهربائية",
+    "tax_registration_number": "214875369",
+    "address": "١٢ شارع الجيش، طنطا، الغربية"
+  },
+  "buyer": {
+    "name": "مؤسسة الشرق للتجارة",
+    "tax_registration_number": "587412963",
+    "address": "٥ شارع الجمهورية، القاهرة"
+  },
+  "lines": [
+    {"description": "ثلاجة ١٦ قدم", "quantity": 3, "unit_price": 18500, "tax_rate": 14},
+    {"description": "غسالة أوتوماتيك ٨ كجم", "quantity": 2, "unit_price": 12750, "tax_rate": 14}
+  ],
+  "totals": {"subtotal": 81000, "tax": 11340, "total": 92340}
+}
