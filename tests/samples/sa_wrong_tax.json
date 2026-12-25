@@ -1,0 +1,14 @@
+{
+  "country": "SA",
+  "invoice_type": "standard",
+  "invoice_number": "INV-2026-0451",
+  "issue_date": "2026-12-18",
+  "currency": "SAR",
+  "seller": {"name": "مؤسسة الرياض للتوريدات", "tax_registration_number": "310123456700003", "address": "الرياض، حي العليا"},
+  "buyer": {"name": "شركة جدة الصناعية", "tax_registration_number": "310987654300003"},
+  "lines": [
+    {"description": "خدمة صيانة", "quantity": 1, "unit_price": 10000, "tax_rate": 15},
+    {"description": "قطع غيار", "quantity": 5, "unit_price": 400, "tax_rate": 15}
+  ],
+  "totals": {"subtotal": 12000, "tax": 1500, "total": 13500}
+}
